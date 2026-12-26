@@ -3,7 +3,7 @@ hs="\e[33m >>>>>>>>>>>>>"
 he="<<<<<<<<<<<<<<< \e[0m"
 script_path=$(dirname $(realpath $0))
 artifacts_url=https://raw.githubusercontent.com/raghudevopsb90/roboshop-microservices/main/artifacts
-mysql_host=mysql.rdevopsb90.online
+mysql_host=mysql.bhavin.online
 mysql_root_password=RoboShop@1
 
 if [ $(id -u) -ne 0 ]; then
