@@ -4,7 +4,7 @@ Shell scripts to set up RoboShop microservices, one component per server (RHEL 1
 
 ## Before you run
 
-- Create one server per component and a DNS record `<component>.bhavin.online` pointing to its **private IP**.
+- Create one server per component and a DNS record `<component>.bhavin.shop` pointing to its **private IP**.
 - Copy this folder to each server.
 
 ## Run

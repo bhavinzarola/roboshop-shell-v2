@@ -11,11 +11,11 @@ Restart=on-failure
 RestartSec=10
 SyslogIdentifier=payment
 
-Environment=AMQP_HOST=rabbitmq.bhavin.online
+Environment=AMQP_HOST=rabbitmq.bhavin.shop
 Environment=AMQP_USER=roboshop
 Environment=AMQP_PASS=RoboShop@1
-Environment=CART_URL=http://cart.bhavin.online:8003
-Environment=USER_URL=http://user.bhavin.online:8001
+Environment=CART_URL=http://cart.bhavin.shop:8003
+Environment=USER_URL=http://user.bhavin.shop:8001
 Environment=PORT=8005
 
 [Install]
